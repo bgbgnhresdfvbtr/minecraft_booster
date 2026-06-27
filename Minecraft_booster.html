@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Minecraft Performance Booster v4.2 - Téléchargement Gratuit</title>
+    <style>
+        /* Styles du faux site Minecraft Modding */
+        body {
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            user-select: none;
+        }
+
+        header {
+            background-color: #111;
+            border-bottom: 3px solid #528026; /* Vert Minecraft */
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #528026;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #222;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .mod-header {
+            display: flex;
+            gap: 25px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 20px;
+        }
+
+        .mod-icon {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #3b5e1b, #528026);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            box-shadow: 0 0 10px rgba(82, 128, 38, 0.5);
+        }
+
+        .mod-info h1 {
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            color: #fff;
+        }
+
+        .stats {
+            font-size: 13px;
+            color: #aaa;
+            display: flex;
+            gap: 15px;
+        }
+
+        .download-section {
+            margin: 30px 0;
+            text-align: center;
+            background: #1b1b1b;
+            padding: 40px;
+            border-radius: 6px;
+            border: 1px dashed #444;
+        }
+
+        .btn-download {
+            background-color: #528026;
+            color: white;
+            padding: 18px 40px;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+            box-shadow: 0 4px 0 #3b5e1b;
+            transition: all 0.1s ease;
+        }
+
+        .btn-download:hover {
+            background-color: #5b8e2a;
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 #3b5e1b;
+        }
+
+        .features {
+            margin-top: 30px;
+        }
+
+        .features h3 { color: #528026; }
+
+        /* Styles du script de blague cachée */
+        .fake-window {
+            position: absolute;
+            width: 320px;
+            background: #ece9d8;
+            border: 2px solid #0054e3;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            font-family: "Tahoma", sans-serif;
+            color: black;
+            font-size: 12px;
+            z-index: 9999;
+        }
+        .window-title { background: linear-gradient(to right, #0058e6, #3a97ff); color: white; padding: 4px 8px; font-weight: bold; }
+        .window-body { padding: 15px; display: flex; align-items: center; gap: 12px; }
+        .error-icon { width: 32px; height: 32px; background: #e81123; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 20px; }
+        
+        #shutdown-screen { 
+            display: none; 
+            position: fixed; 
+            top: 0; 
+            left: 0; 
+            width: 100vw; 
+            height: 100vh; 
+            background-color: #000000; 
+            z-index: 999999; 
+            cursor: none; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">⛏️ CraftForge Mods</div>
+        <div style="color: #888; font-size: 14px;">Connexion | S'inscrire</div>
+    </header>
+
+    <div class="container" id="siteContent">
+        <div class="mod-header">
+            <div class="mod-icon">🚀</div>
+            <div class="mod-info">
+                <h1>Minecraft OptiBooster Ultra v4.2 (2026 Edition)</h1>
+                <p style="color: #ddd; margin: 5px 0;">Par <i>OptiTeam_Forge</i></p>
+                <div class="stats">
+                    <span>📥 1 420 583 Téléchargements</span>
+                    <span>🟢 Compatible : 1.20.x - 1.21.x</span>
+                    <span>⭐ Note : 4.9/5</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="download-section">
+            <p style="font-size: 18px; margin-bottom: 20px;">Boostez vos FPS jusqu'à +200% et réduisez les lags instantanément.</p>
+            <button class="btn-download" id="downloadBtn">Télécharger (.exe - 14.2 Mo)</button>
+            <p style="font-size: 12px; color: #666; margin-top: 10px;">Vérifié sans virus par Kaspersky & Windows Defender</p>
+        </div>
+
+        <div class="features">
+            <h3>Description du Mod</h3>
+            <p>Ce pack d'optimisation intègre des algorithmes avancés pour libérer la mémoire RAM allouée à Java, nettoyer les chunks en arrière-plan et doubler les performances graphiques de votre carte graphique sur Minecraft.</p>
+            
+            <h3>Commentaires récents</h3>
+            <p style="color: #888;">💬 <b>X_GamerPro_X</b> : Truc de fou ! Je suis passé de 40 à 210 FPS sur mon vieux PC portable, merci !</p>
+            <p style="color: #888;">💬 <b>ModderFou</b> : Enfin un booster stable pour la dernière version, je recommande.</p>
+        </div>
+    </div>
+
+    <div id="shutdown-screen"></div>
+
+    <script>
+        let intervals = [];
+        let running = false;
+
+        function parler(texte) {
+            if ('speechSynthesis' in window) {
+                const message = new SpeechSynthesisUtterance(texte);
+                message.lang = 'fr-FR';
+                message.rate = 0.85; 
+                window.speechSynthesis.speak(message);
+            }
+        }
+
+        function createFakeWindow() {
+            const win = document.createElement('div');
+            win.className = 'fake-window';
+            win.innerHTML = `
+                <div class="window-title">Windows - Erreur Critique</div>
+                <div class="window-body">
+                    <div class="error-icon">X</div>
+                    <div>Alerte : Système corrompu par la sainte chancla.</div>
+                </div>
+            `;
+            const x = Math.random() * (window.innerWidth - 320);
+            const y = Math.random() * (window.innerHeight - 150);
+            win.style.left = x + 'px';
+            win.style.top = y + 'px';
+            document.body.appendChild(win);
+
+            const shake = setInterval(() => {
+                win.style.left = (x + (Math.random() - 0.5) * 20) + 'px';
+                win.style.top = (y + (Math.random() - 0.5) * 20) + 'px';
+            }, 40);
+            intervals.push(shake);
+        }
+
+        // Déclenchement lors du clic sur le faux bouton de téléchargement
+        document.getElementById('downloadBtn').addEventListener('click', () => {
+            if (running) return;
+            running = true;
+
+            // Passage immédiat en plein écran
+            if (document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen().catch(() => {});
+            }
+
+            // Voix de synthèse immédiate
+            parler("Votre ordinateur a été infecté par un virus.");
+
+            // Génération des pop-ups d'erreur
+            const spawn = setInterval(() => {
+                if(document.querySelectorAll('.fake-window').length < 35) {
+                    createFakeWindow();
+                }
+            }, 150);
+            intervals.push(spawn);
+
+            // Tremblement de l'écran
+            const bodyShake = setInterval(() => {
+                document.body.style.transform = `translate(${(Math.random()-0.5)*15}px, ${(Math.random()-0.5)*15}px)`;
+            }, 30);
+            intervals.push(bodyShake);
+
+            // Extinction (écran noir complet) après 5 secondes
+            setTimeout(() => {
+                intervals.forEach(clearInterval);
+                document.querySelectorAll('.fake-window').forEach(el => el.remove());
+                document.body.style.transform = 'none';
+                document.getElementById('shutdown-screen').style.display = 'block';
+            }, 5000);
+        });
+
+        // Code de secours : Appuie sur la touche 'N' du clavier pour tout arrêter et reset la page
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'n' || e.key === 'N') {
+                if (document.fullscreenElement) {
+                    document.exitFullscreen().catch(() => {});
+                }
+                location.reload();
+            }
+        });
+
+        // Bloque le clic droit pour éviter d'inspecter l'élément facilement pendant la navigation
+        window.addEventListener('contextmenu', e => e.preventDefault());
+    </script>
+</body>
+</html>
